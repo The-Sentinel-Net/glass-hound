@@ -1,0 +1,11 @@
+.python_libs/
+venv/
+.venv/
+ENV/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+.git/
+.astropy_cache/
